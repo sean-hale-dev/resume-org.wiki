@@ -15,7 +15,7 @@ To see all employees who have the skill, as well as another skill:
 To see all employees that have the skill, or a substitute skill:
 > ExampleSkill | Skill2
 
-Parentheses should be used, similarly to in math (PEMDAS), to group specific items of the search.
+Parentheses should be used, similarly to in math (PEMDAS), to group specific items of searches as they get more complicated.
 
 To see all employees that have either one skill or another, but not a third skill:
 > (ExampleSkill | Skill2) & !Skill3
