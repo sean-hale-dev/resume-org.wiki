@@ -1,7 +1,8 @@
 # Example Searches for the Resume Searcher
 Logical operators can be difficult to grasp at first. Here are some example searches that can be used as a baseline.
 
-For the purposes of demonstration, "ExampleSkill" will be used as the name of a skill that is desired
+For the purposes of demonstration, "ExampleSkill" will be used as the name of a skill that is desired.
+
 To see all employees who have the skill:
 > ExampleSkill
 
