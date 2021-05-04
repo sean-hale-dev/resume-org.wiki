@@ -1,5 +1,6 @@
 This page documents the API endpoints within /src/server/server.js. Endpoints are managed by Express, and contain fairly standard Express logic including request bodies, response bodies, and data stored within both req and res.
 The endpoints documented are in the same order as they occur within the server file.
+***
 
 
 `/api/resume-upload` **POST endpoint**
