@@ -30,4 +30,6 @@ To view numbers on how many employees fulfill specific criteria, navigate to URL
 ![Report Page](https://github.com/sean-hale-dev/resume-org/blob/dev/Documentation/Wireframes/Report%20Page.png)
 
 ### Administrative Dashboard
-To edit 
+To view, edit, and delete profiles, navigate to URL/admin
+![Admin Panel](https://github.com/sean-hale-dev/resume-org/blob/dev/Documentation/Wireframes/Adminpanel.png)
+
