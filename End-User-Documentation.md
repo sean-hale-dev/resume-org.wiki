@@ -8,7 +8,7 @@ If a user has higher permissions, additional functionality will be available. If
 The additional functionality includes database searches, resume viewing, resume downloading, and database employee statistics, such as how many employees have a specific skill or set of skills. 
 
 ### Database Searching
-To run a search on the stored resumes, navigate to the below page at _{Endpoint URL}_, and use the search bar. The search bar supports logical operators, including | (OR), & (AND), ! (NOT), ^ (XOR), and * (NOR). For example, if a user wants to see employees who know both React and Angular, the search would be > react & angular
+To run a search on the stored resumes, navigate to the below page at _URL/database_, and use the search bar. The search bar supports logical operators, including | (OR), & (AND), ! (NOT), ^ (XOR), and * (NOR). For example, if a user wants to see employees who know both React and Angular, the search would be > react & angular
 
 If the user wants either react or angular, the search would be 
 > react | angular
