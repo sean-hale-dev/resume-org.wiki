@@ -9,6 +9,7 @@ The additional functionality includes database searches, resume viewing, resume 
 
 ### Database Searching
 To run a search on the stored resumes, navigate to the below page at _{Endpoint URL}_, and use the search bar. The search bar supports logical operators, including | (OR), & (AND), ! (NOT), ^ (XOR), and * (NOR). For example, if a user wants to see employees who know both React and Angular, the search would be > react & angular
+![Resume Search](https://github.com/sean-hale-dev/resume-org/blob/dev/Documentation/Wireframes/Resume%20Search.png)
 If the user wants either react or angular, the search would be 
 > react | angular
 
