@@ -1,6 +1,6 @@
 There are three access levels for the tool.
 
-The lowest access level is Employee, then Manager, then Admin. Each higher access level also has all of the access of the previous levels
+The lowest access level is Employee, then Manager, then Admin. **Each higher access level also has all of the access of the previous levels**
 
 ### Employee
 An employee can log in, update their own profile information, upload a resume, and edit their own skills. They can also download their own resume.
