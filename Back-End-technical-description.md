@@ -46,7 +46,7 @@ Info: This endpoint calls the getResumeSkillsByUserID function to handle databas
 
 `/api/updateResumeSkills`:  POST request
 Input: Array of skills 
-Output: Database updates, 
+Output: Database updates, JSON object confirming success
 Info: This endpoint calls the updateResumeSkillsByUserID function to handle database querying and creation of the json object.
 
 `/api/skill-display-names`:  POST request
@@ -54,3 +54,7 @@ Input: Nested arrays, representing skills in the database and their display name
 Output: JSON object, database updates so that each skill has a "display name" string
 Info: This endpoint is for aesthetic changes to the way that skills display on the front end. Skill strings  are stored in the database in all lowercase, so this endpoint adds in a string in proper grammar, with capitalizations
 
+`/api/getAllSearchableSkills`:  POST request
+Input: User ID
+Output: JSON object of all searchable skills stored in the database
+Info: This endpoint calls the getAllSearchableSkills function, which handles database querying and the creation of the JSON object
