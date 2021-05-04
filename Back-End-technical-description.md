@@ -20,7 +20,7 @@ Output: JSON object from "resumeSearch" function
 Info: This endpoint receives a search request from the manager's search page and validates authorization. Next, it searches the database based on the query input. Finally, it returns a JSON object of all of the employees found that match the query.
 
 
-`/api/resume-report`: ** POST endpoint**
+`/api/resume-report`: **POST endpoint**
 
 Input: Post request containing a search string and a user ID for the requesting user.
 
@@ -29,7 +29,7 @@ Output: JSON object from "generateReport" function
 Info: This endpoint receives a request (same format as Search requests) from the reports page, and validates authorization. Next, it searches the database based on the query input. Finally, it returns a JSON object of statistics on the overall database, such as total number of employees that match the query. 
 
 
-`/api/resume-download`: ** GET request**
+`/api/resume-download`: **GET request**
 
 Input: Get request containing a resume ID and a user ID for the requesting user.
 
@@ -65,7 +65,7 @@ Output: JSON object representing the employee who updated their profile
 Info: This endpoint uses cookies to check if the user is authorized: if so, their profile details are updated using the body.details object, which is a JSON of fields to update, and their updated values.
 
 
-`/api/getResumeSkills`: ** GET request**
+`/api/getResumeSkills`: **GET request**
 
 Input: User ID
 
@@ -110,7 +110,7 @@ Output: JSON object of permissions of that user
 Info: The three tiers of permissions are admin, manager, or employee, as documented in the Permissions Documentation page.
 
 
- `/api/adminGetProfiles`: ** GET request**
+ `/api/adminGetProfiles`: **GET request**
 
 Input: UserID of an admin
 
