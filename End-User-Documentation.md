@@ -11,6 +11,7 @@ The additional functionality includes database searches, resume viewing, resume 
 To run a search on the stored resumes, navigate to the below page at _{Endpoint URL}_, and use the search bar. The search bar supports logical operators, including | (OR), & (AND), ! (NOT), ^ (XOR), and * (NOR). For example, if a user wants to see employees who know both React and Angular, the search would be > react & angular
 If the user wants either react or angular, the search would be 
 > react | angular
+
 More example searches can be found on the Example Search wiki page. 
 To learn more about the application of these logical operators, see https://javascript.info/logical-operators
 
