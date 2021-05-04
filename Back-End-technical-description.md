@@ -54,12 +54,27 @@ Input: Nested arrays, representing skills in the database and their display name
 Output: JSON object, database updates so that each skill has a "display name" string
 Info: This endpoint is for aesthetic changes to the way that skills display on the front end. Skill strings  are stored in the database in all lowercase, so this endpoint adds in a string in proper grammar, with capitalizations
 
-`/api/getAllSearchableSkills`:  POST request
+`/api/getAllSearchableSkills`:  GET request
 Input: User ID
 Output: JSON object of all searchable skills stored in the database
 Info: This endpoint calls the getAllSearchableSkills function, which handles database querying and the creation of the JSON object
 
-`/api/getClientPermissions`:  POST request
+`/api/getClientPermissions`:  GET request
 Input: UserID
 Output: JSON object of permissions of that user
-Info: The three tiers of permissions are admin, manager, or employee, as documented in the Permissions Documentation page. 
+Info: The three tiers of permissions are admin, manager, or employee, as documented in the Permissions Documentation page.
+
+ `/api/adminGetProfiles`:  GET request
+Input: UserID of an admin
+Output: JSON of all profiles in the auth system
+Info: This is an admin-only endpoint that displays every profile that exists in our auth system. This will likely not be useful once the tool is integrated into Active Directory
+
+ `/api/adminUpdateProfile`:  POST request
+Input: Admin userID, targetUserID of profile to update
+Output: JSON confirming the fields that were updated
+Info: This is an admin-only endpoint that force-updates a specific user's profile info. This will likely not be useful once it is integrated into Active Directory
+
+ `/api/adminDeleteProfile`:  POST request
+Input: Admin userID, targetUserID of profile to delete
+Output: JSON confirming the profile was deleted
+Info: This is an admin-only endpoint that force-deletes a specific user's profile, such as if they were fired. This will likely not be useful once it is integrated into Active Directory
