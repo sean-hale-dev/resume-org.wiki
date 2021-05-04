@@ -1,4 +1,4 @@
-This page documents the API endpoints within /src/server/server.js. 
+This page documents the API endpoints within /src/server/server.js. Endpoints are managed by Express, and contain fairly standard Express logic including request bodies, response bodies, and data stored within both req and res.
 The endpoints documented are in the same order as they occur within the server file.
 
 `/api/resume-upload` POST endpoint
@@ -23,3 +23,34 @@ Info: This endpoint receives a request (same format as Search requests) from the
 Input: Get request containing a resume ID and a user ID for the requesting user.
 Output: File download of resume file 
 This endpoint receives a request from the "download resume" button. The database is queried, and the resume is returned to the front-end, and a download is offered to the user. 
+
+`/api/login`:  POST request
+Input: User credentials
+Output: JSON object representing the employee that logged in
+Info: This endpoint handles logging in. Calls the handleLogin function
+
+`/api/getProfile`:  GET request
+Input: User ID, cookies from the user's browser
+Output: JSON object containing the employee's profile data
+Info: This endpoint uses cookies to check if the user is authorized: if so, their profile data is returned.
+
+`/api/updateProfile`:  POST request
+Input: User ID, strings in body.details for profile fields to update.
+Output: JSON object representing the employee who updated their profile
+Info: This endpoint uses cookies to check if the user is authorized: if so, their profile details are updated using the body.details object, which is a JSON of fields to update, and their updated values.
+
+`/api/getResumeSkills`:  GET request
+Input: User ID
+Output: JSON of skills contained for that user
+Info: This endpoint calls the getResumeSkillsByUserID function to handle database querying and creation of the json object.
+
+`/api/updateResumeSkills`:  POST request
+Input: Array of skills 
+Output: Database updates, 
+Info: This endpoint calls the updateResumeSkillsByUserID function to handle database querying and creation of the json object.
+
+`/api/skill-display-names`:  POST request
+Input: Nested arrays, representing skills in the database and their display names for the front-end.
+Output: JSON object, database updates so that each skill has a "display name" string
+Info: This endpoint is for aesthetic changes to the way that skills display on the front end. Skill strings  are stored in the database in all lowercase, so this endpoint adds in a string in proper grammar, with capitalizations
+
