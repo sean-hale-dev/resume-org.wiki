@@ -9,7 +9,7 @@ The additional functionality includes database searches, resume viewing, resume 
 
 ### Database Searching
 To run a search on the stored resumes, navigate to the below page at _{Endpoint URL}_, and use the search bar. The search bar supports logical operators, including | (OR), & (AND), ! (NOT), ^ (XOR), and * (NOR). For example, if a user wants to see employees who know both React and Angular, the search would be > react & angular
-![Resume Search](https://github.com/sean-hale-dev/resume-org/blob/dev/Documentation/Wireframes/Resume%20Search.png)
+
 If the user wants either react or angular, the search would be 
 > react | angular
 
@@ -17,7 +17,7 @@ More example searches can be found on the Example Search wiki page.
 To learn more about the application of these logical operators, see https://javascript.info/logical-operators
 
 Once a search is executed, a list of employees and their matching skills will be displayed. 
-_{Example image}_
+![Resume Search](https://github.com/sean-hale-dev/resume-org/blob/dev/Documentation/Wireframes/Resume%20Search.png)
 
 ### Resume Viewing and Downloading
 To view the resume of an employee, select their name from the list that was produced from the search. This will display their resume in the browser, and offer a download of the file as well. Example below 
