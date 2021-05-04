@@ -1,7 +1,7 @@
 ## For Employees:
 The only functionalities that Employees will be using is uploading a resume, and editing their parsed skills. 
-To upload a resume, first authenticate on the login page using your ECS credentials, then navigate to the below page at _{Endpoint URL}_, and select Upload. The tool accepts .docx files or Adobe Acrobat PDFs. 
-_{screenshot of page here, didn't want to use wireframe to avoid confusion}_
+To upload a resume, first authenticate on the login page using your ECS credentials, then navigate to the below page at _{URL/resume}_, and select Upload. The tool accepts .docx files or Adobe Acrobat PDFs. 
+![Resume Upload](https://github.com/sean-hale-dev/resume-org/blob/dev/Documentation/Wireframes/Resume%20Upload.png)
 
 ## For Administrators and Managers:
 If a user has higher permissions, additional functionality will be available. If you believe you should have advanced permissions, contact _{ECS Internal User responsible}_. Resume upload will still be available via the above directions.
