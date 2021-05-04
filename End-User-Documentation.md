@@ -28,3 +28,6 @@ To view the resume of an employee, select View Resume next to their name from th
 ### Database Statistics
 To view numbers on how many employees fulfill specific criteria, navigate to URL/reports. This search bar follows the same rules as the ones described in Database Searching above. When a search is executed, statistics will be displayed that detail the information stored on the database. 
 ![Report Page](https://github.com/sean-hale-dev/resume-org/blob/dev/Documentation/Wireframes/Report%20Page.png)
+
+### Administrative Dashboard
+To edit 
