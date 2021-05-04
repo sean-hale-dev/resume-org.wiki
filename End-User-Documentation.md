@@ -23,6 +23,7 @@ Once a search is executed, a list of employees and their matching skills will be
 To view the resume of an employee, select View Resume next to their name from the list that was produced from the search. This will display their resume in the browser, and offer a download of the file as well. Example below 
 ![Resume Download](https://github.com/sean-hale-dev/resume-org/blob/dev/Documentation/Wireframes/Resume%20Download.png)
 
+
 ###Database Statistics
 To view numbers on how many employees fulfill specific criteria, navigate to URL/reports. This search bar follows the same rules as the ones described in Database Searching above. When a search is executed, statistics will be displayed that detail the information stored on the database. 
 ![Report Page](https://github.com/sean-hale-dev/resume-org/blob/dev/Documentation/Wireframes/Report%20Page.png)
