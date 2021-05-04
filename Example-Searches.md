@@ -6,20 +6,28 @@ For the purposes of demonstration, "ExampleSkill" will be used as the name of a 
 To see all employees who have the skill:
 > ExampleSkill
 
-To see all employees who do not have the skill:
+All employees who do not have the skill:
 > !ExampleSkill
 
-To see all employees who have the skill, as well as another skill:
+All employees who have the skill, as well as another skill:
 > ExampleSkill & Skill2
+And this can be extended indefinitely: you can put in 5 skills all separated with an & to get people with all of those skills
 
-To see all employees that have the skill, or a substitute skill:
+All employees that have the skill, or a substitute skill:
 > ExampleSkill | Skill2
 
 Parentheses should be used, similarly to in math (PEMDAS), to group specific items of searches as they get more complicated.
 
-To see all employees that have either one skill or another, but not a third skill:
+All employees that have either one skill or another, but not a third skill:
 > (ExampleSkill | Skill2) & !Skill3
 
-To see all employees that have either one skill or another, but not both, use XOR: 
+All employees that have either one skill or another, but not both, use XOR: 
 > ExampleSkill * Skill2
+
+All employees that have at least one skill from each group
+> (ExampleSkill | ExampleSkill2) & (ExampleSkill3 | ExampleSkill4)
+
+All employees that have at least one skill from each group
+> (ExampleSkill | ExampleSkill2) & (ExampleSkill3 | ExampleSkill4)
+
 
