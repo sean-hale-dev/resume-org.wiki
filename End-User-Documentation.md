@@ -32,4 +32,4 @@ To view numbers on how many employees fulfill specific criteria, navigate to URL
 ### Administrative Dashboard
 To view, edit, and delete profiles, navigate to URL/admin
 ![Admin Panel](https://github.com/sean-hale-dev/resume-org/blob/dev/Documentation/Wireframes/Adminpanel.png)
-
+Deletion will prompt with a confirm bubble, while Edit will open a dialogue to edit profile fields.
