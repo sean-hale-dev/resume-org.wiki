@@ -58,3 +58,8 @@ Info: This endpoint is for aesthetic changes to the way that skills display on t
 Input: User ID
 Output: JSON object of all searchable skills stored in the database
 Info: This endpoint calls the getAllSearchableSkills function, which handles database querying and the creation of the JSON object
+
+`/api/getClientPermissions`:  POST request
+Input: UserID
+Output: JSON object of permissions of that user
+Info: The three tiers of permissions are admin, manager, or employee, as documented in the Permissions Documentation page. 
