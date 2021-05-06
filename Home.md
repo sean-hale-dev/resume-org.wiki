@@ -26,9 +26,9 @@ For user information:
 
 End User Documentation
 
-Example Searches
+[Example Searches](https://github.com/sean-hale-dev/resume-org/wiki/Example-Searches)
 
-Access levels
+[Access levels](https://github.com/sean-hale-dev/resume-org/wiki/Access-levels)
 
 
 ***
