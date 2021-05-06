@@ -25,7 +25,7 @@ For high level information:
 
 For user information: 
 
-End User Documentation
+[End User Documentation](https://github.com/sean-hale-dev/resume-org/wiki/End-User-Documentation)
 
 [Example Searches](https://github.com/sean-hale-dev/resume-org/wiki/Example-Searches)
 
