@@ -44,4 +44,7 @@ All employees that have at least one skill from each group
 All employees that have at least one skill from each group
 > (ExampleSkill | ExampleSkill2) & (ExampleSkill3 | ExampleSkill4)
 
+Any employee that has one skill, but not the second skill
+> ExampleSkill & !ExampleSkill2
+
 
