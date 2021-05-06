@@ -17,11 +17,9 @@ For the purposes of demonstration, "ExampleSkill" will be used as the name of a 
 
 To see all employees who have the skill:
 > ExampleSkill
-![ex1](https://github.com/sean-hale-dev/resume-org/blob/dev/Documentation/Wireframes/Example%20Search%201.png)
 
 All employees who do not have the skill:
 > !ExampleSkill
-![ex2](https://github.com/sean-hale-dev/resume-org/blob/dev/Documentation/Wireframes/Example%20Search%202.png)
 
 All employees who have the skill, as well as another skill:
 > ExampleSkill & Skill2
