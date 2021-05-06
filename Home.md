@@ -5,7 +5,7 @@ There are a number of pages to help anyone interacting with the tool understand 
 
 ***
 
-For executive level information:
+For high level information:
 
 Back end high level description
 
