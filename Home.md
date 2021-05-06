@@ -1,6 +1,6 @@
 Welcome to the resume-org wiki!
  
-There are a number of pages to help anyone interacting with the tool understand the work flow, permissions, and actions involved. 
+There are a number of pages to help anyone interacting with the tool understand the work flow, permissions, and actions involved. To view a page, click on the corresponding link on the right side of this wiki.
 
 
 ***
