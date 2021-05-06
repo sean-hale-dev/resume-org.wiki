@@ -1,13 +1,15 @@
 # Example Searches for the Resume Searcher
-Logical operators can be difficult to grasp at first. Here are some example searches that can be used as a baseline.
+Logical operators can be difficult to grasp at first. Here are some example searches that can be used for both the Resume Database and the Report pages. These example searches are not comprehensive, and logical operators can be used to make quite complex queries if necessary. 
 
 For the purposes of demonstration, "ExampleSkill" will be used as the name of a skill that is desired.
 
 To see all employees who have the skill:
 > ExampleSkill
+![ex1](https://github.com/sean-hale-dev/resume-org/blob/dev/Documentation/Wireframes/Example%20Search%201.png)
 
 All employees who do not have the skill:
 > !ExampleSkill
+![ex2](https://github.com/sean-hale-dev/resume-org/blob/dev/Documentation/Wireframes/Example%20Search%202.png)
 
 All employees who have the skill, as well as another skill:
 > ExampleSkill & Skill2
