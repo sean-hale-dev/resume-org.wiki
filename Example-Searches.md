@@ -7,7 +7,7 @@ Logical operators can be difficult to grasp at first. Here are some example sear
 
 ! (NOT) - For removing someone who meets at least one qualification, such as "Does Not Know Angular" 
 
-* (XOR) - For finding someone who meets exactly one qualification, such as "Knows Angular Or React but not both"
+\* (XOR) - For finding someone who meets exactly one qualification, such as "Knows Angular Or React but not both"
 
 
 ***
