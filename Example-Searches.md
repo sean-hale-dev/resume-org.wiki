@@ -1,5 +1,17 @@
 # Example Searches for the Resume Searcher
-Logical operators can be difficult to grasp at first. Here are some example searches that can be used for both the Resume Database and the Report pages. These example searches are not comprehensive, and logical operators can be used to make quite complex queries if necessary. 
+Logical operators can be difficult to grasp at first. Here are some example searches that can be used for both the Resume Database and the Report pages. These example searches are not comprehensive, and logical operators can be used to make quite complex queries if necessary. The logical operators supported are as follows
+
+& (AND) - For finding someone who meets multiple qualifications, such as "Knows Angular And React" 
+
+| (OR)  - For finding someone who meets at least one qualification, such as "Knows Angular Or React" 
+
+! (NOT) - For removing someone who meets at least one qualification, such as "Does Not Know Angular" 
+
+* (XOR) - For finding someone who meets exactly one qualification, such as "Knows Angular Or React but not both"
+
+
+***
+
 
 For the purposes of demonstration, "ExampleSkill" will be used as the name of a skill that is desired.
 
