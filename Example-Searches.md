@@ -13,7 +13,9 @@ All employees who do not have the skill:
 
 All employees who have the skill, as well as another skill:
 > ExampleSkill & Skill2
+
 And this can be extended indefinitely: you can put in 5 skills all separated with an & to get people with all of those skills
+![example 3](https://github.com/sean-hale-dev/resume-org/blob/dev/Documentation/Wireframes/Example%20Search%203.png)
 
 All employees that have the skill, or a substitute skill:
 > ExampleSkill | Skill2
