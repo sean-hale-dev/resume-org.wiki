@@ -13,9 +13,9 @@ There are a number of pages in this wiki to help anyone interacting with the too
 
 For high level information:
 
-Back end high level description
+[Back end high level description](https://github.com/sean-hale-dev/resume-org/wiki/Back-end-high-level-description)
 
-Access levels
+[Access levels](https://github.com/sean-hale-dev/resume-org/wiki/Access-levels)
 
 [Final Report document](https://github.com/sean-hale-dev/resume-org/blob/dev/Team2_Final_Report.docx)
 
@@ -36,8 +36,8 @@ End User Documentation
 
 For developer information:
 
-Back end high level description
+[Back end high level description](https://github.com/sean-hale-dev/resume-org/wiki/Back-end-high-level-description)
 
-Back End technical description
+[Back end technical description](https://github.com/sean-hale-dev/resume-org/wiki/Back-end-technical-description)
 
-Front end technical description
+[Front end technical description](https://github.com/sean-hale-dev/resume-org/wiki/Front-end-technical-description)
