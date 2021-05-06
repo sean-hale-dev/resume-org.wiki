@@ -5,7 +5,7 @@ Logical operators can be difficult to grasp at first. Here are some example sear
 
 | (OR)  - For finding someone who meets at least one qualification, such as "Knows Angular Or React" 
 
-! (NOT) - For removing someone who meets at least one qualification, such as "Does Not Know Angular" 
+! (NOT) - For removing results from a query, such as "Does Not Know Angular" 
 
 \* (XOR) - For finding someone who meets exactly one qualification, such as "Knows Angular Or React but not both"
 
