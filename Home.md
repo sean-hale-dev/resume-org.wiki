@@ -17,6 +17,8 @@ Back end high level description
 
 Access levels
 
+[Final Report document](https://github.com/sean-hale-dev/resume-org/blob/dev/Team2_Final_Report.docx)
+
 
 ***
 
