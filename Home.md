@@ -6,7 +6,7 @@ The primary purpose of the tool is to allow managers to search through a databas
 
 The RPI student team consisted of [Sean Hale](https://www.linkedin.com/mwlite/in/sean-h-39a99412a), Andrew L’Italien, [Alden Ford](https://www.linkedin.com/in/alden-ford/), Jonathan Wong, and [Kolby Fisher](https://www.linkedin.com/in/kolby-fisher-138130182/). For an in-depth report on the process of developing the tool, download [our Final Report document](https://github.com/sean-hale-dev/resume-org/blob/dev/Team2_Final_Report.docx).
  
-There are a number of pages to help anyone interacting with the tool understand the work flow, permissions, and actions involved. To view a page, click on the corresponding link on the right side of this wiki.
+There are a number of pages in this wiki to help anyone interacting with the tool understand the work flow, permissions, and actions involved. To view a page, click on the corresponding link on the right side of this wiki.
 
 
 ***
