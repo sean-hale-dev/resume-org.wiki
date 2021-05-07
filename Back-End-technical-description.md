@@ -3,6 +3,7 @@ The endpoints documented are in the same order as they occur within the server f
 
 ***
 **Key item:** The primary action item that needs replacing is within the .env file in the same directory, which contains three API points.
+
 MONGO_SERVER_URI: A link to the mongo server hosted in AWS EC2
 
 MONGO_SEARCH_URI: Another link to the mongo server, using a user designated for search
