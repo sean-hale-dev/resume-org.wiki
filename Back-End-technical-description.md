@@ -1,5 +1,14 @@
 This page documents the API endpoints within /src/server/server.js. Endpoints are managed by Express, and contain fairly standard Express logic including request bodies, response bodies, and data stored within both req and res.
 The endpoints documented are in the same order as they occur within the server file.
+
+***
+**Key item:** The primary action item that needs replacing is within the .env file in the same directory, which contains three API points.
+MONGO_SERVER_URI: A link to the mongo server hosted in AWS EC2
+MONGO_SEARCH_URI: Another link to the mongo server, using a user designated for search
+PROMPT_API_KEY: This is for the parser API, which is accessed on line 19 of /src/server/server.js.
+For security sake, this information will be emailed to Stephen to avoid publishing API keys on github.
+
+
 ***
 
 
